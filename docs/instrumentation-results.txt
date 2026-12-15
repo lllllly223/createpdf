@@ -1,0 +1,10 @@
+
+com.example.pdf_trans.ExampleInstrumentedTest:.
+swati4star.createpdf.InputFlowTest:.
+swati4star.createpdf.PdfStoreTest:....
+
+Time: 7.277
+
+OK (6 tests)
+
+

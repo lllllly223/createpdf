@@ -1,0 +1,34 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Local IDE, build output, signing material and publishing helpers
+/.idea/
+/.kotlin/
+**/build/
+**/__pycache__/
+.local-tools/
+*.apk
+*.aab
+*.jks
+*.keystore
+.env
+.env.*
+# Host-specific telemetry state and emulator logs
+/docs/emulator-test*.log
+/docs/token-usage/checkpoints.json
+/docs/token-usage/completion-status.json
+/docs/token-usage/finalizer-*.log
+/docs/ui-*.png
