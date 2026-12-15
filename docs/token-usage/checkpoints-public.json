@@ -96,7 +96,19 @@
         "reasoning_output_tokens": 20414,
         "total_tokens": 27853736
       }
+    },
+    {
+      "phase": "GitHub上传与校验",
+      "timestamp": "2026-12-15T12:07:39.713Z",
+      "usage": {
+        "input_tokens": 28403977,
+        "cached_input_tokens": 27910123,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 74271,
+        "reasoning_output_tokens": 20788,
+        "total_tokens": 28478248
+      }
     }
   ],
-  "refreshed_at": "2026-12-15T12:06:30.901100+00:00"
+  "refreshed_at": "2026-12-15T12:08:18.701568+00:00"
 }
