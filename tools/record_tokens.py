@@ -32,6 +32,8 @@ if not state['checkpoints']:
 state['checkpoints'].append({'phase':args.phase,**latest})
 state['refreshed_at']=datetime.now(timezone.utc).isoformat()
 state_path.write_text(json.dumps(state,ensure_ascii=False,indent=2),encoding='utf-8')
+public={'source':'Codex token_count.info.total_token_usage','checkpoints':state['checkpoints'],'refreshed_at':state['refreshed_at']}
+(DEST/'checkpoints-public.json').write_text(json.dumps(public,ensure_ascii=False,indent=2),encoding='utf-8')
 with (DEST/'stages.csv').open('w',encoding='utf-8-sig',newline='') as f:
  writer=csv.DictWriter(f,fieldnames=['phase','from_utc','to_utc',*KEYS]);writer.writeheader()
  for before,after in zip(state['checkpoints'],state['checkpoints'][1:]):

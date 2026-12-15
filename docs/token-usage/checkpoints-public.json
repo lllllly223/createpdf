@@ -84,7 +84,19 @@
         "reasoning_output_tokens": 17107,
         "total_tokens": 21541655
       }
+    },
+    {
+      "phase": "GitHub发布准备与授权检查",
+      "timestamp": "2026-12-15T12:05:51.013Z",
+      "usage": {
+        "input_tokens": 27780303,
+        "cached_input_tokens": 27287231,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 73433,
+        "reasoning_output_tokens": 20414,
+        "total_tokens": 27853736
+      }
     }
   ],
-  "refreshed_at": "2026-12-15T09:56:00.680384+00:00"
+  "refreshed_at": "2026-12-15T12:06:30.901100+00:00"
 }
