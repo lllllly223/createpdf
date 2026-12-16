@@ -108,7 +108,19 @@
         "reasoning_output_tokens": 20788,
         "total_tokens": 28478248
       }
+    },
+    {
+      "phase": "仓库改名与公开设置",
+      "timestamp": "2026-12-16T01:17:20.562Z",
+      "usage": {
+        "input_tokens": 30655006,
+        "cached_input_tokens": 29830654,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 76904,
+        "reasoning_output_tokens": 22207,
+        "total_tokens": 30731910
+      }
     }
   ],
-  "refreshed_at": "2026-12-15T12:08:18.701568+00:00"
+  "refreshed_at": "2026-12-16T01:17:37.973056+00:00"
 }
